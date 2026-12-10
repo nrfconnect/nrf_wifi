@@ -1,4 +1,4 @@
-# Generated from commit: 2291fa57d1f620a114142a861305ea21d6447f06
+# Generated from PR #2418 (commit: b255021ddf42dcac5f6a5f76e0fd9734ab86ea49)
 # Auto-generated file, do not edit, use update_blobs.py to update
 name: nrf_wifi
 build:
@@ -7,46 +7,46 @@ build:
 blobs:
 
     - path: wifi_fw_bins/default/nrf70.bin
-      sha256: 130fc82d08c737ce02913e4f15fdb9bc69ede639a87a312e0b4380324ecc5915
+      sha256: 8a135071f9042d30dc6c0b15fe5a4111524e61e0cb10877bc1c0f6d9926bcfd8
       type: img
-      version: '1.2.14.13'
+      version: '1.2.14.14'
       license-path: ./LICENSE.txt
-      url: https://github.com/nrfconnect/sdk-nrfxlib/raw/2291fa57d1f620a114142a861305ea21d6447f06/nrf_wifi/bin/zephyr/default/nrf70.bin
+      url: https://github.com/nrfconnect/sdk-nrfxlib/raw/b255021ddf42dcac5f6a5f76e0fd9734ab86ea49/nrf_wifi/bin/zephyr/default/nrf70.bin
       description: nRF70 Wi-Fi firmware for default mode
       doc-url: https://docs.nordicsemi.com/bundle/ps_nrf7000/page/chapters/notice/doc/notice_on_sw.html
 
     - path: wifi_fw_bins/scan_only/nrf70.bin
-      sha256: 3210db51c93a71a4a6dc7d8717830c0b4de58c209bed84f83339fa06781b0622
+      sha256: 4329c2956b2d934f83aa53ae19a10ae87594edf38237b0158cf93fd77ed6f16e
       type: img
-      version: '1.2.14.13'
+      version: '1.2.14.14'
       license-path: ./LICENSE.txt
-      url: https://github.com/nrfconnect/sdk-nrfxlib/raw/2291fa57d1f620a114142a861305ea21d6447f06/nrf_wifi/bin/zephyr/scan_only/nrf70.bin
+      url: https://github.com/nrfconnect/sdk-nrfxlib/raw/b255021ddf42dcac5f6a5f76e0fd9734ab86ea49/nrf_wifi/bin/zephyr/scan_only/nrf70.bin
       description: nRF70 Wi-Fi firmware for scan_only mode
       doc-url: https://docs.nordicsemi.com/bundle/ps_nrf7000/page/chapters/notice/doc/notice_on_sw.html
 
     - path: wifi_fw_bins/radio_test/nrf70.bin
-      sha256: 9eca1adfa570a2fb3103643a0de4c2ab6a83b2cf32a02a36121305ae4fe99cb7
+      sha256: ca2269dfee7b7ab4cbe5997ac17a301cb5d239775e0aa436952625671c2ae3f4
       type: img
-      version: '1.2.14.13'
+      version: '1.2.14.14'
       license-path: ./LICENSE.txt
-      url: https://github.com/nrfconnect/sdk-nrfxlib/raw/2291fa57d1f620a114142a861305ea21d6447f06/nrf_wifi/bin/zephyr/radio_test/nrf70.bin
+      url: https://github.com/nrfconnect/sdk-nrfxlib/raw/b255021ddf42dcac5f6a5f76e0fd9734ab86ea49/nrf_wifi/bin/zephyr/radio_test/nrf70.bin
       description: nRF70 Wi-Fi firmware for radio_test mode
       doc-url: https://docs.nordicsemi.com/bundle/ps_nrf7000/page/chapters/notice/doc/notice_on_sw.html
 
     - path: wifi_fw_bins/system_with_raw/nrf70.bin
-      sha256: 832ebb48669ed790e6ddb66190c49d6698e41b8a561b8bb672112dd22b349936
+      sha256: 4a48584c8eab129ab57966e94c243fd61d149f1fc5605551670fdf45ddf6edc8
       type: img
-      version: '1.2.14.13'
+      version: '1.2.14.14'
       license-path: ./LICENSE.txt
-      url: https://github.com/nrfconnect/sdk-nrfxlib/raw/2291fa57d1f620a114142a861305ea21d6447f06/nrf_wifi/bin/zephyr/system_with_raw/nrf70.bin
+      url: https://github.com/nrfconnect/sdk-nrfxlib/raw/b255021ddf42dcac5f6a5f76e0fd9734ab86ea49/nrf_wifi/bin/zephyr/system_with_raw/nrf70.bin
       description: nRF70 Wi-Fi firmware for system_with_raw mode
       doc-url: https://docs.nordicsemi.com/bundle/ps_nrf7000/page/chapters/notice/doc/notice_on_sw.html
 
     - path: wifi_fw_bins/offloaded_raw_tx/nrf70.bin
-      sha256: ab91387d65599c9459c1b294152df87844e14687c6fdc7b0b94183b7326745a6
+      sha256: d2171c9bde5393163a1c9e644dc3d7e9048e7ed8506e53297397895cb8d734a4
       type: img
-      version: '1.2.14.13'
+      version: '1.2.14.14'
       license-path: ./LICENSE.txt
-      url: https://github.com/nrfconnect/sdk-nrfxlib/raw/2291fa57d1f620a114142a861305ea21d6447f06/nrf_wifi/bin/zephyr/offloaded_raw_tx/nrf70.bin
+      url: https://github.com/nrfconnect/sdk-nrfxlib/raw/b255021ddf42dcac5f6a5f76e0fd9734ab86ea49/nrf_wifi/bin/zephyr/offloaded_raw_tx/nrf70.bin
       description: nRF70 Wi-Fi firmware for offloaded_raw_tx mode
       doc-url: https://docs.nordicsemi.com/bundle/ps_nrf7000/page/chapters/notice/doc/notice_on_sw.html
